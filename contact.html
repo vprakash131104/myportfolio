@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Prakash V</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="home.html">PRAKASH V</a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell main-content">
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h1>Let's connect for job opportunities and interviews.</h1>
+        <p class="lead">
+          I am open to conversations about entry-level software roles, internship opportunities, and Java developer positions where I can contribute and grow.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h3>Direct details</h3>
+          <p><strong>Phone:</strong> <a href="tel:+916381169812">+91 63811 69812</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/vprakash131104" target="_blank" rel="noopener noreferrer">github.com/vprakash131104</a></p>
+          <p><strong>Availability:</strong> Open to fresher and junior developer opportunities.</p>
+        </article>
+
+        <article class="contact-card">
+          <h3>Send a message</h3>
+          <form class="contact-form" id="contactForm">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="your@email.com" required>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Share an opportunity or interview details" required></textarea>
+            </div>
+            <input type="submit" value="Send Message">
+            <p class="form-response" id="formResponse" aria-live="polite"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell">
+      <p>Prepared for recruiter outreach, interview scheduling, and early-career software opportunities.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener("load", function () {
+      var form = document.getElementById("contactForm");
+      var response = document.getElementById("formResponse");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        var name = document.getElementById("name").value.trim();
+        var email = document.getElementById("email").value.trim();
+        var message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !message) {
+          response.textContent = "Please fill in all fields before sending your message.";
+          response.className = "form-response error";
+          return;
+        }
+
+        var subject = encodeURIComponent("Portfolio contact from " + name);
+        var body = encodeURIComponent(
+          "Name: " + name + "\n" +
+          "Email: " + email + "\n\n" +
+          "Message:\n" + message
+        );
+
+        response.textContent = "Thank you. Your message is ready and your email app will open now.";
+        response.className = "form-response success";
+
+        window.location.href = "mailto:vprakash131104@gmail.com?subject=" + subject + "&body=" + body;
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>

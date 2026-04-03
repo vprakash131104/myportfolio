@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prakash V | Java Developer Portfolio</title>
+  <meta name="description" content="Career portfolio of Prakash V, a Java and Spring Boot focused computer science graduate building backend and web solutions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="home.html">PRAKASH V</a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell main-content">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Welcome to my portfolio</span>
+          <h1>Building reliable Java applications with a career-ready mindset.</h1>
+          <p class="lead">
+            I am Prakash V, a Computer Science graduate focused on Java, Spring Boot, and web development. I enjoy creating clean, useful applications and I am actively looking for an opportunity where I can contribute, learn quickly, and grow into a strong software engineer.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="project.html">View My Projects</a>
+            <a class="button button-secondary" href="contact.html">Chat with Me</a>
+            <a class="button button-secondary" href="contact.html">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <article class="stat-card">
+              <strong>Java</strong>
+              <p class="muted">Focused on backend fundamentals, logic building, and application structure.</p>
+            </article>
+            <article class="stat-card">
+              <strong>Spring Boot</strong>
+              <p class="muted">Interested in REST APIs, CRUD workflows, and scalable service development.</p>
+            </article>
+            <article class="stat-card">
+              <strong>Team Ready</strong>
+              <p class="muted">Prepared to bring discipline, ownership, and a fast-learning attitude to a company environment.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="logo-orbit" aria-hidden="true">
+            <span class="logo-ring ring-one"></span>
+            <span class="logo-ring ring-two"></span>
+            <span class="logo-core">VP</span>
+          </div>
+          <div class="hero-card">
+            <img class="hero-profile-image" src="image/Praka1311.png" alt="Portrait of Prakash V">
+            <div class="profile-card">
+              <h2>Prakash V</h2>
+              <p>Java Developer | Spring Boot Enthusiast | Entry-Level Software Engineer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Why hire me</span>
+        <h2>A clear first impression for recruiters and hiring managers.</h2>
+        <p class="lead">
+          This portfolio is designed to show not only my technical interests, but also the working style I would bring to a company: consistency, willingness to learn, and attention to practical business problems.
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="section-card">
+          <span class="metric">01</span>
+          <h3>Strong technical direction</h3>
+          <p>I am building my career around Java, Spring Boot, HTML, CSS, and Git, with a goal of becoming a dependable backend developer.</p>
+        </article>
+        <article class="section-card">
+          <span class="metric">02</span>
+          <h3>Project-based learning</h3>
+          <p>I improve through hands-on work, using projects to practice problem solving, application design, and clean implementation.</p>
+        </article>
+        <article class="section-card">
+          <span class="metric">03</span>
+          <h3>Career-focused attitude</h3>
+          <p>I value professionalism, communication, and continuous improvement, which helps me fit well into structured development teams.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="banner">
+        <div>
+          <span class="section-tag">Quick summary</span>
+          <h3>Open to entry-level software development roles.</h3>
+          <p>I am looking for opportunities in Java development, backend engineering, and software trainee roles where I can contribute from day one and keep improving.</p>
+        </div>
+        <a class="button button-primary" href="about.html">Read My Background</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <article class="section-card quote-card">
+        <span class="section-tag">Thirukkural</span>
+        <p class="tamil-quote">எண்ணித் துணிக கருமம்; துணிந்தபின் எண்ணுவது இழுக்கு.</p>
+        <p class="quote-meaning">Think well before you act; after action begins, hesitation becomes a weakness. This reflects my approach to learning, planning, and building software carefully.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell">
+      <p>Prakash V | Career Portfolio | Ready for HR review and interview conversations</p>
+    </div>
+  </footer>
+
+  <div class="welcome-toast" id="welcomeToast" aria-live="polite">
+    <strong>Welcome</strong>
+    Thanks for visiting my portfolio. I am excited to share my skills and career goals.
+  </div>
+
+  <div class="welcome-alert" id="welcomeAlert" aria-hidden="true">
+    <div class="welcome-alert-card">
+      <div class="welcome-alert-logo">VP</div>
+      <h2>Welcome to My Portfolio</h2>
+      <p>Explore my profile, projects, and skills as I grow toward a software engineering career.</p>
+      <button type="button" class="button button-primary" id="closeWelcomeAlert">Enter Website</button>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener("load", function () {
+      var toast = document.getElementById("welcomeToast");
+      var alertBox = document.getElementById("welcomeAlert");
+      var closeButton = document.getElementById("closeWelcomeAlert");
+      toast.classList.add("show");
+      alertBox.classList.add("show");
+      alertBox.setAttribute("aria-hidden", "false");
+
+      window.setTimeout(function () {
+        toast.classList.remove("show");
+      }, 4200);
+
+      window.setTimeout(function () {
+        if (alertBox.classList.contains("show")) {
+          alertBox.classList.remove("show");
+          alertBox.setAttribute("aria-hidden", "true");
+        }
+      }, 5200);
+
+      closeButton.addEventListener("click", function () {
+        alertBox.classList.remove("show");
+        alertBox.setAttribute("aria-hidden", "true");
+      });
+    });
+  </script>
+</body>
+</html>
